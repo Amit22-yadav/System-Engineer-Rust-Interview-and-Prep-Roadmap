@@ -14,3 +14,6 @@ credibly to it.
 - [ ] **Write a small CRD + Operator** — even a toy one. This is the concrete, demonstrable unit
       that closes the gap; reading alone doesn't count for this one.
 - [ ] **Kubeflow, Prometheus** — awareness-level only, named in real postings alongside K8s.
+
+
+
